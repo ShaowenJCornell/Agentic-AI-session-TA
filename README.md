@@ -1,3 +1,4 @@
+
 # Agentic AI session TA
 
 Template repository for the BME 6120 Project 4 agentic AI session.
@@ -10,6 +11,7 @@ same environment:
 
 - Python 3.12, with numpy, pandas, scipy, matplotlib, seaborn, statsmodels, scikit-learn and
   ipykernel (versions pinned in [`requirements.txt`](requirements.txt))
+- R 4.6.0, with native libraries for installing paper-specific packages
 - Node.js
 - Claude Code (`claude`)
 - GitHub Copilot CLI (`copilot`)

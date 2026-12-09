@@ -1,7 +1,7 @@
 // BME 6120 Project 4: shared dev container. DRAFT, Nov 16, 2026. Not yet test-built.
 // Save as .devcontainer/devcontainer.json in the template repo. Every codespace opened
 // from that repo (or from its https://codespaces.new/OWNER/REPO link) is built from this
-// file, so every student gets the same Python setup and all four agent CLIs.
+// file, so every student gets the same Python and R setup and all four agent CLIs.
 {
   "name": "BME 6120 Project 4",
   "image": "python:3.12-bookworm",
@@ -27,14 +27,17 @@
     "antigravity": "curl -fsSL https://antigravity.google/cli/install.sh | bash",
     // Replace with the class's existing pinned Python install (numpy, pandas, scipy,
     // matplotlib, seaborn, statsmodels, scikit-learn, ipykernel).
-    "python": "pip install --no-cache-dir -r requirements.txt"
+    "python": "pip install --no-cache-dir -r requirements.txt",
+    // Posit's Debian 12 build avoids the expired CRAN apt signing key. Keep R 4.6
+    // on PATH and install native libraries used to build common paper-specific packages.
+    "r": "apt-get update && apt-get install -y --no-install-recommends cmake libcurl4-openssl-dev libssl-dev libxml2-dev libfontconfig1-dev libmagick++-dev libuv1-dev libnlopt-dev libharfbuzz-dev libfribidi-dev libfreetype6-dev && curl -fsSLo /tmp/r-4.6.0_1_amd64.deb https://cdn.posit.co/r/debian-12/pkgs/r-4.6.0_1_amd64.deb && apt-get install -y --no-install-recommends /tmp/r-4.6.0_1_amd64.deb && rm /tmp/r-4.6.0_1_amd64.deb"
   },
 
   // The python image runs as root, so agy lands in /root/.local/bin. Adding it here
-  // makes agy work in every terminal without reopening one. Change the path if you
-  // switch to an image with a non-root user.
+  // makes agy and R work in every terminal without reopening one. Change the path if
+  // you switch to an image with a non-root user.
   "remoteEnv": {
-    "PATH": "${containerEnv:PATH}:/root/.local/bin"
+    "PATH": "${containerEnv:PATH}:/root/.local/bin:/opt/R/4.6.0/bin"
   },
 
   "customizations": {

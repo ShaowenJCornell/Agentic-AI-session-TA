@@ -1,0 +1,558 @@
+also installing the dependencies ‘sass’, ‘nloptr’, ‘bslib’, ‘pbkrtest’, ‘lme4’, ‘gargle’, ‘textshaping’, ‘fs’, ‘rmarkdown’, ‘car’, ‘googledrive’, ‘googlesheets4’, ‘ragg’, ‘reprex’, ‘rstatix’
+
+trying URL 'https://cloud.r-project.org/src/contrib/sass_0.5.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/nloptr_2.2.1.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/bslib_0.12.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/pbkrtest_0.5.5.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/lme4_2.1-0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/gargle_1.7.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/textshaping_1.1.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/fs_2.1.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/rmarkdown_2.32.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/car_3.1-5.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/googledrive_2.2.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/googlesheets4_1.1.3.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/ragg_1.5.2.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/reprex_2.1.1.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/rstatix_1.1.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/tidyverse_2.0.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/ggpubr_1.0.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/survminer_0.5.2.tar.gz'
+* installing *source* package ‘nloptr’ ...
+** this is package ‘nloptr’ version ‘2.2.1’
+** package ‘nloptr’ successfully unpacked and MD5 sums checked
+** using staged installation
+'config' variable 'CXX11FLAGS' is defunct
+checking whether the C++ compiler works... yes
+checking for C++ compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... no
+checking for suffix of object files... o
+checking whether the compiler supports GNU C++... yes
+checking whether g++ -std=gnu++20 accepts -g... yes
+checking for g++ -std=gnu++20 option to enable C++11 features... -std=gnu++11
+checking how to run the C++ preprocessor... g++ -std=gnu++20 -std=gnu++11 -E
+checking whether the compiler supports GNU C++... (cached) yes
+checking whether g++ -std=gnu++20 -std=gnu++11 accepts -g... (cached) yes
+checking for g++ -std=gnu++20 -std=gnu++11 option to enable C++11 features... (cached) -std=gnu++11
+checking for pkg-config... /usr/bin/pkg-config
+checking if pkg-config knows NLopt... yes
+checking for pkg-config checking NLopt version... >= 2.7.0
+Copying headers found in /usr/include into inst/include
+configure: creating ./config.status
+config.status: creating src/Makevars
+** libs
+using C compiler: ‘gcc (Debian 12.2.0-14+deb12u1) 12.2.0’
+using C++ compiler: ‘g++ (Debian 12.2.0-14+deb12u1) 12.2.0’
+g++ -std=gnu++20 -I"/opt/R/4.6.0/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2   -c dummy.cpp -o dummy.o
+gcc -I"/opt/R/4.6.0/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2  -c init_nloptr.c -o init_nloptr.o
+gcc -I"/opt/R/4.6.0/lib/R/include" -DNDEBUG   -I/usr/local/include    -fpic  -g -O2  -c nloptr.c -o nloptr.o
+g++ -std=gnu++20 -shared -L/opt/R/4.6.0/lib/R/lib -L/usr/local/lib -o nloptr.so dummy.o init_nloptr.o nloptr.o -llapack -lblas -lgfortran -lm -lquadmath -lnlopt -L/opt/R/4.6.0/lib/R/lib -lR
+installing to /opt/R/4.6.0/lib/R/library/00LOCK-nloptr/00new/nloptr/libs
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (nloptr)
+* installing *source* package ‘textshaping’ ...
+** this is package ‘textshaping’ version ‘1.1.0’
+** package ‘textshaping’ successfully unpacked and MD5 sums checked
+** using staged installation
+Found pkg-config cflags and libs!
+Using PKG_CFLAGS=-I/usr/include/harfbuzz -I/usr/include/freetype2 -I/usr/include/libpng16 -I/usr/include/glib-2.0 -I/usr/lib/x86_64-linux-gnu/glib-2.0/include -I/usr/include/fribidi 
+Using PKG_LIBS=-lharfbuzz -lfreetype -lfribidi 
+** libs
+using C++ compiler: ‘g++ (Debian 12.2.0-14+deb12u1) 12.2.0’
+g++ -std=gnu++20 -I"/opt/R/4.6.0/lib/R/include" -DNDEBUG -DNDEBUG -I/usr/include/harfbuzz -I/usr/include/freetype2 -I/usr/include/libpng16 -I/usr/include/glib-2.0 -I/usr/lib/x86_64-linux-gnu/glib-2.0/include -I/usr/include/fribidi  -I'/opt/R/4.6.0/lib/R/library/cpp11/include' -I'/opt/R/4.6.0/lib/R/library/systemfonts/include' -I/usr/local/include    -fpic  -g -O2   -c cpp11.cpp -o cpp11.o
+g++ -std=gnu++20 -I"/opt/R/4.6.0/lib/R/include" -DNDEBUG -DNDEBUG -I/usr/include/harfbuzz -I/usr/include/freetype2 -I/usr/include/libpng16 -I/usr/include/glib-2.0 -I/usr/lib/x86_64-linux-gnu/glib-2.0/include -I/usr/include/fribidi  -I'/opt/R/4.6.0/lib/R/library/cpp11/include' -I'/opt/R/4.6.0/lib/R/library/systemfonts/include' -I/usr/local/include    -fpic  -g -O2   -c face_feature.cpp -o face_feature.o
+g++ -std=gnu++20 -I"/opt/R/4.6.0/lib/R/include" -DNDEBUG -DNDEBUG -I/usr/include/harfbuzz -I/usr/include/freetype2 -I/usr/include/libpng16 -I/usr/include/glib-2.0 -I/usr/lib/x86_64-linux-gnu/glib-2.0/include -I/usr/include/fribidi  -I'/opt/R/4.6.0/lib/R/library/cpp11/include' -I'/opt/R/4.6.0/lib/R/library/systemfonts/include' -I/usr/local/include    -fpic  -g -O2   -c hb_shaper.cpp -o hb_shaper.o
+g++ -std=gnu++20 -I"/opt/R/4.6.0/lib/R/include" -DNDEBUG -DNDEBUG -I/usr/include/harfbuzz -I/usr/include/freetype2 -I/usr/include/libpng16 -I/usr/include/glib-2.0 -I/usr/lib/x86_64-linux-gnu/glib-2.0/include -I/usr/include/fribidi  -I'/opt/R/4.6.0/lib/R/library/cpp11/include' -I'/opt/R/4.6.0/lib/R/library/systemfonts/include' -I/usr/local/include    -fpic  -g -O2   -c init.cpp -o init.o
+g++ -std=gnu++20 -I"/opt/R/4.6.0/lib/R/include" -DNDEBUG -DNDEBUG -I/usr/include/harfbuzz -I/usr/include/freetype2 -I/usr/include/libpng16 -I/usr/include/glib-2.0 -I/usr/lib/x86_64-linux-gnu/glib-2.0/include -I/usr/include/fribidi  -I'/opt/R/4.6.0/lib/R/library/cpp11/include' -I'/opt/R/4.6.0/lib/R/library/systemfonts/include' -I/usr/local/include    -fpic  -g -O2   -c math_layout.cpp -o math_layout.o
+g++ -std=gnu++20 -I"/opt/R/4.6.0/lib/R/include" -DNDEBUG -DNDEBUG -I/usr/include/harfbuzz -I/usr/include/freetype2 -I/usr/include/libpng16 -I/usr/include/glib-2.0 -I/usr/lib/x86_64-linux-gnu/glib-2.0/include -I/usr/include/fribidi  -I'/opt/R/4.6.0/lib/R/library/cpp11/include' -I'/opt/R/4.6.0/lib/R/library/systemfonts/include' -I/usr/local/include    -fpic  -g -O2   -c math_parser.cpp -o math_parser.o
+g++ -std=gnu++20 -I"/opt/R/4.6.0/lib/R/include" -DNDEBUG -DNDEBUG -I/usr/include/harfbuzz -I/usr/include/freetype2 -I/usr/include/libpng16 -I/usr/include/glib-2.0 -I/usr/lib/x86_64-linux-gnu/glib-2.0/include -I/usr/include/fribidi  -I'/opt/R/4.6.0/lib/R/library/cpp11/include' -I'/opt/R/4.6.0/lib/R/library/systemfonts/include' -I/usr/local/include    -fpic  -g -O2   -c math_symbols.cpp -o math_symbols.o
+g++ -std=gnu++20 -I"/opt/R/4.6.0/lib/R/include" -DNDEBUG -DNDEBUG -I/usr/include/harfbuzz -I/usr/include/freetype2 -I/usr/include/libpng16 -I/usr/include/glib-2.0 -I/usr/lib/x86_64-linux-gnu/glib-2.0/include -I/usr/include/fribidi  -I'/opt/R/4.6.0/lib/R/library/cpp11/include' -I'/opt/R/4.6.0/lib/R/library/systemfonts/include' -I/usr/local/include    -fpic  -g -O2   -c math_tables.cpp -o math_tables.o
+g++ -std=gnu++20 -I"/opt/R/4.6.0/lib/R/include" -DNDEBUG -DNDEBUG -I/usr/include/harfbuzz -I/usr/include/freetype2 -I/usr/include/libpng16 -I/usr/include/glib-2.0 -I/usr/lib/x86_64-linux-gnu/glib-2.0/include -I/usr/include/fribidi  -I'/opt/R/4.6.0/lib/R/library/cpp11/include' -I'/opt/R/4.6.0/lib/R/library/systemfonts/include' -I/usr/local/include    -fpic  -g -O2   -c shape_math.cpp -o shape_math.o
+g++ -std=gnu++20 -I"/opt/R/4.6.0/lib/R/include" -DNDEBUG -DNDEBUG -I/usr/include/harfbuzz -I/usr/include/freetype2 -I/usr/include/libpng16 -I/usr/include/glib-2.0 -I/usr/lib/x86_64-linux-gnu/glib-2.0/include -I/usr/include/fribidi  -I'/opt/R/4.6.0/lib/R/library/cpp11/include' -I'/opt/R/4.6.0/lib/R/library/systemfonts/include' -I/usr/local/include    -fpic  -g -O2   -c string_bidi.cpp -o string_bidi.o
+g++ -std=gnu++20 -I"/opt/R/4.6.0/lib/R/include" -DNDEBUG -DNDEBUG -I/usr/include/harfbuzz -I/usr/include/freetype2 -I/usr/include/libpng16 -I/usr/include/glib-2.0 -I/usr/lib/x86_64-linux-gnu/glib-2.0/include -I/usr/include/fribidi  -I'/opt/R/4.6.0/lib/R/library/cpp11/include' -I'/opt/R/4.6.0/lib/R/library/systemfonts/include' -I/usr/local/include    -fpic  -g -O2   -c string_metrics.cpp -o string_metrics.o
+g++ -std=gnu++20 -I"/opt/R/4.6.0/lib/R/include" -DNDEBUG -DNDEBUG -I/usr/include/harfbuzz -I/usr/include/freetype2 -I/usr/include/libpng16 -I/usr/include/glib-2.0 -I/usr/lib/x86_64-linux-gnu/glib-2.0/include -I/usr/include/fribidi  -I'/opt/R/4.6.0/lib/R/library/cpp11/include' -I'/opt/R/4.6.0/lib/R/library/systemfonts/include' -I/usr/local/include    -fpic  -g -O2   -c string_shape.cpp -o string_shape.o
+g++ -std=gnu++20 -I"/opt/R/4.6.0/lib/R/include" -DNDEBUG -DNDEBUG -I/usr/include/harfbuzz -I/usr/include/freetype2 -I/usr/include/libpng16 -I/usr/include/glib-2.0 -I/usr/lib/x86_64-linux-gnu/glib-2.0/include -I/usr/include/fribidi  -I'/opt/R/4.6.0/lib/R/library/cpp11/include' -I'/opt/R/4.6.0/lib/R/library/systemfonts/include' -I/usr/local/include    -fpic  -g -O2   -c typst_parser.cpp -o typst_parser.o
+g++ -std=gnu++20 -shared -L/opt/R/4.6.0/lib/R/lib -L/usr/local/lib -o textshaping.so cpp11.o face_feature.o hb_shaper.o init.o math_layout.o math_parser.o math_symbols.o math_tables.o shape_math.o string_bidi.o string_metrics.o string_shape.o typst_parser.o -lharfbuzz -lfreetype -lfribidi -L/opt/R/4.6.0/lib/R/lib -lR
+installing to /opt/R/4.6.0/lib/R/library/00LOCK-textshaping/00new/textshaping/libs
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (textshaping)
+* installing *source* package ‘fs’ ...
+** this is package ‘fs’ version ‘2.1.0’
+** package ‘fs’ successfully unpacked and MD5 sums checked
+** using staged installation
+Found pkg-config cflags and libs!
+Using PKG_CFLAGS=
+Using PKG_LIBS=-luv -lpthread -ldl -lrt 
+** libs
+using C++ compiler: ‘g++ (Debian 12.2.0-14+deb12u1) 12.2.0’
+g++ -std=gnu++20 -I"/opt/R/4.6.0/lib/R/include" -DNDEBUG -I.   -I/usr/local/include    -fpic  -g -O2   -c dir.cc -o dir.o
+g++ -std=gnu++20 -I"/opt/R/4.6.0/lib/R/include" -DNDEBUG -I.   -I/usr/local/include    -fpic  -g -O2   -c error.cc -o error.o
+g++ -std=gnu++20 -I"/opt/R/4.6.0/lib/R/include" -DNDEBUG -I.   -I/usr/local/include    -fpic  -g -O2   -c file.cc -o file.o
+g++ -std=gnu++20 -I"/opt/R/4.6.0/lib/R/include" -DNDEBUG -I.   -I/usr/local/include    -fpic  -g -O2   -c fs.cc -o fs.o
+g++ -std=gnu++20 -I"/opt/R/4.6.0/lib/R/include" -DNDEBUG -I.   -I/usr/local/include    -fpic  -g -O2   -c getmode.cc -o getmode.o
+g++ -std=gnu++20 -I"/opt/R/4.6.0/lib/R/include" -DNDEBUG -I.   -I/usr/local/include    -fpic  -g -O2   -c id.cc -o id.o
+g++ -std=gnu++20 -I"/opt/R/4.6.0/lib/R/include" -DNDEBUG -I.   -I/usr/local/include    -fpic  -g -O2   -c init.cc -o init.o
+g++ -std=gnu++20 -I"/opt/R/4.6.0/lib/R/include" -DNDEBUG -I.   -I/usr/local/include    -fpic  -g -O2   -c link.cc -o link.o
+g++ -std=gnu++20 -I"/opt/R/4.6.0/lib/R/include" -DNDEBUG -I.   -I/usr/local/include    -fpic  -g -O2   -c path.cc -o path.o
+g++ -std=gnu++20 -I"/opt/R/4.6.0/lib/R/include" -DNDEBUG -I.   -I/usr/local/include    -fpic  -g -O2   -c utils.cc -o utils.o
+g++ -std=gnu++20 -I"/opt/R/4.6.0/lib/R/include" -DNDEBUG -I.   -I/usr/local/include    -fpic  -g -O2   -c unix/getmode.cc -o unix/getmode.o
+gcc -I"/opt/R/4.6.0/lib/R/include" -DNDEBUG -I.   -I/usr/local/include   -fvisibility=hidden -fpic  -g -O2  -c bsd/setmode.c -o bsd/setmode.o
+gcc -I"/opt/R/4.6.0/lib/R/include" -DNDEBUG -I.   -I/usr/local/include   -fvisibility=hidden -fpic  -g -O2  -c bsd/strmode.c -o bsd/strmode.o
+gcc -I"/opt/R/4.6.0/lib/R/include" -DNDEBUG -I.   -I/usr/local/include   -fvisibility=hidden -fpic  -g -O2  -c bsd/reallocarray.c -o bsd/reallocarray.o
+g++ -std=gnu++20 -shared -L/opt/R/4.6.0/lib/R/lib -L/usr/local/lib -o fs.so dir.o error.o file.o fs.o getmode.o id.o init.o link.o path.o utils.o unix/getmode.o bsd/setmode.o bsd/strmode.o bsd/reallocarray.o -luv -lpthread -ldl -lrt -L/opt/R/4.6.0/lib/R/lib -lR
+installing to /opt/R/4.6.0/lib/R/library/00LOCK-fs/00new/fs/libs
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (fs)
+* installing *source* package ‘sass’ ...
+** this is package ‘sass’ version ‘0.5.0’
+** package ‘sass’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C compiler: ‘gcc (Debian 12.2.0-14+deb12u1) 12.2.0’
+using C++ compiler: ‘g++ (Debian 12.2.0-14+deb12u1) 12.2.0’
+gcc -I"/opt/R/4.6.0/lib/R/include" -DNDEBUG -I./libsass/include  -I/usr/local/include    -fpic  -g -O2  -c compile.c -o compile.o
+g++ -std=gnu++20 -I"/opt/R/4.6.0/lib/R/include" -DNDEBUG -I./libsass/include  -I/usr/local/include    -fpic  -g -O2   -c init.cpp -o init.o
+MAKEFLAGS= CC="gcc" CFLAGS="-g -O2 " CXX="g++ -std=gnu++20" AR="ar" LDFLAGS="-L/usr/local/lib" make -C libsass
+make[1]: Entering directory '/tmp/RtmpIUs5hl/R.INSTALL130f1202cf185/sass/src/libsass'
+gcc -g -O2  -O2 -I ./include  -fPIC -c -o src/cencode.o src/cencode.c
+g++ -std=gnu++20 -Wall -O2 -std=c++11 -I ./include  -fPIC -c -o src/ast.o src/ast.cpp
+g++ -std=gnu++20 -Wall -O2 -std=c++11 -I ./include  -fPIC -c -o src/ast_values.o src/ast_values.cpp
+g++ -std=gnu++20 -Wall -O2 -std=c++11 -I ./include  -fPIC -c -o src/ast_supports.o src/ast_supports.cpp
+g++ -std=gnu++20 -Wall -O2 -std=c++11 -I ./include  -fPIC -c -o src/ast_sel_cmp.o src/ast_sel_cmp.cpp
+g++ -std=gnu++20 -Wall -O2 -std=c++11 -I ./include  -fPIC -c -o src/ast_sel_unify.o src/ast_sel_unify.cpp
+g++ -std=gnu++20 -Wall -O2 -std=c++11 -I ./include  -fPIC -c -o src/ast_sel_super.o src/ast_sel_super.cpp
+g++ -std=gnu++20 -Wall -O2 -std=c++11 -I ./include  -fPIC -c -o src/ast_sel_weave.o src/ast_sel_weave.cpp
+g++ -std=gnu++20 -Wall -O2 -std=c++11 -I ./include  -fPIC -c -o src/ast_selectors.o src/ast_selectors.cpp
+g++ -std=gnu++20 -Wall -O2 -std=c++11 -I ./include  -fPIC -c -o src/context.o src/context.cpp
+g++ -std=gnu++20 -Wall -O2 -std=c++11 -I ./include  -fPIC -c -o src/constants.o src/constants.cpp
+g++ -std=gnu++20 -Wall -O2 -std=c++11 -I ./include  -fPIC -c -o src/fn_utils.o src/fn_utils.cpp
+g++ -std=gnu++20 -Wall -O2 -std=c++11 -I ./include  -fPIC -c -o src/fn_miscs.o src/fn_miscs.cpp
+g++ -std=gnu++20 -Wall -O2 -std=c++11 -I ./include  -fPIC -c -o src/fn_maps.o src/fn_maps.cpp
+g++ -std=gnu++20 -Wall -O2 -std=c++11 -I ./include  -fPIC -c -o src/fn_lists.o src/fn_lists.cpp
+g++ -std=gnu++20 -Wall -O2 -std=c++11 -I ./include  -fPIC -c -o src/fn_colors.o src/fn_colors.cpp
+g++ -std=gnu++20 -Wall -O2 -std=c++11 -I ./include  -fPIC -c -o src/fn_numbers.o src/fn_numbers.cpp
+g++ -std=gnu++20 -Wall -O2 -std=c++11 -I ./include  -fPIC -c -o src/fn_strings.o src/fn_strings.cpp
+g++ -std=gnu++20 -Wall -O2 -std=c++11 -I ./include  -fPIC -c -o src/fn_selectors.o src/fn_selectors.cpp
+g++ -std=gnu++20 -Wall -O2 -std=c++11 -I ./include  -fPIC -c -o src/color_maps.o src/color_maps.cpp
+g++ -std=gnu++20 -Wall -O2 -std=c++11 -I ./include  -fPIC -c -o src/environment.o src/environment.cpp
+g++ -std=gnu++20 -Wall -O2 -std=c++11 -I ./include  -fPIC -c -o src/ast_fwd_decl.o src/ast_fwd_decl.cpp
+g++ -std=gnu++20 -Wall -O2 -std=c++11 -I ./include  -fPIC -c -o src/bind.o src/bind.cpp
+g++ -std=gnu++20 -Wall -O2 -std=c++11 -I ./include  -fPIC -c -o src/file.o src/file.cpp
+g++ -std=gnu++20 -Wall -O2 -std=c++11 -I ./include  -fPIC -c -o src/util.o src/util.cpp
+g++ -std=gnu++20 -Wall -O2 -std=c++11 -I ./include  -fPIC -c -o src/util_string.o src/util_string.cpp
+g++ -std=gnu++20 -Wall -O2 -std=c++11 -I ./include  -fPIC -c -o src/json.o src/json.cpp
+g++ -std=gnu++20 -Wall -O2 -std=c++11 -I ./include  -fPIC -c -o src/units.o src/units.cpp
+g++ -std=gnu++20 -Wall -O2 -std=c++11 -I ./include  -fPIC -c -o src/values.o src/values.cpp
+g++ -std=gnu++20 -Wall -O2 -std=c++11 -I ./include  -fPIC -c -o src/plugins.o src/plugins.cpp
+g++ -std=gnu++20 -Wall -O2 -std=c++11 -I ./include  -fPIC -c -o src/source.o src/source.cpp
+g++ -std=gnu++20 -Wall -O2 -std=c++11 -I ./include  -fPIC -c -o src/position.o src/position.cpp
+g++ -std=gnu++20 -Wall -O2 -std=c++11 -I ./include  -fPIC -c -o src/lexer.o src/lexer.cpp
+g++ -std=gnu++20 -Wall -O2 -std=c++11 -I ./include  -fPIC -c -o src/parser.o src/parser.cpp
+g++ -std=gnu++20 -Wall -O2 -std=c++11 -I ./include  -fPIC -c -o src/parser_selectors.o src/parser_selectors.cpp
+g++ -std=gnu++20 -Wall -O2 -std=c++11 -I ./include  -fPIC -c -o src/prelexer.o src/prelexer.cpp
+g++ -std=gnu++20 -Wall -O2 -std=c++11 -I ./include  -fPIC -c -o src/eval.o src/eval.cpp
+g++ -std=gnu++20 -Wall -O2 -std=c++11 -I ./include  -fPIC -c -o src/eval_selectors.o src/eval_selectors.cpp
+g++ -std=gnu++20 -Wall -O2 -std=c++11 -I ./include  -fPIC -c -o src/expand.o src/expand.cpp
+g++ -std=gnu++20 -Wall -O2 -std=c++11 -I ./include  -fPIC -c -o src/listize.o src/listize.cpp
+g++ -std=gnu++20 -Wall -O2 -std=c++11 -I ./include  -fPIC -c -o src/cssize.o src/cssize.cpp
+g++ -std=gnu++20 -Wall -O2 -std=c++11 -I ./include  -fPIC -c -o src/extender.o src/extender.cpp
+g++ -std=gnu++20 -Wall -O2 -std=c++11 -I ./include  -fPIC -c -o src/extension.o src/extension.cpp
+g++ -std=gnu++20 -Wall -O2 -std=c++11 -I ./include  -fPIC -c -o src/stylesheet.o src/stylesheet.cpp
+g++ -std=gnu++20 -Wall -O2 -std=c++11 -I ./include  -fPIC -c -o src/output.o src/output.cpp
+g++ -std=gnu++20 -Wall -O2 -std=c++11 -I ./include  -fPIC -c -o src/inspect.o src/inspect.cpp
+g++ -std=gnu++20 -Wall -O2 -std=c++11 -I ./include  -fPIC -c -o src/emitter.o src/emitter.cpp
+g++ -std=gnu++20 -Wall -O2 -std=c++11 -I ./include  -fPIC -c -o src/check_nesting.o src/check_nesting.cpp
+g++ -std=gnu++20 -Wall -O2 -std=c++11 -I ./include  -fPIC -c -o src/remove_placeholders.o src/remove_placeholders.cpp
+g++ -std=gnu++20 -Wall -O2 -std=c++11 -I ./include  -fPIC -c -o src/sass.o src/sass.cpp
+g++ -std=gnu++20 -Wall -O2 -std=c++11 -I ./include  -fPIC -c -o src/sass_values.o src/sass_values.cpp
+g++ -std=gnu++20 -Wall -O2 -std=c++11 -I ./include  -fPIC -c -o src/sass_context.o src/sass_context.cpp
+g++ -std=gnu++20 -Wall -O2 -std=c++11 -I ./include  -fPIC -c -o src/sass_functions.o src/sass_functions.cpp
+g++ -std=gnu++20 -Wall -O2 -std=c++11 -I ./include  -fPIC -c -o src/sass2scss.o src/sass2scss.cpp
+g++ -std=gnu++20 -Wall -O2 -std=c++11 -I ./include  -fPIC -c -o src/backtrace.o src/backtrace.cpp
+g++ -std=gnu++20 -Wall -O2 -std=c++11 -I ./include  -fPIC -c -o src/operators.o src/operators.cpp
+g++ -std=gnu++20 -Wall -O2 -std=c++11 -I ./include  -fPIC -c -o src/ast2c.o src/ast2c.cpp
+g++ -std=gnu++20 -Wall -O2 -std=c++11 -I ./include  -fPIC -c -o src/c2ast.o src/c2ast.cpp
+g++ -std=gnu++20 -Wall -O2 -std=c++11 -I ./include  -fPIC -c -o src/to_value.o src/to_value.cpp
+g++ -std=gnu++20 -Wall -O2 -std=c++11 -I ./include  -fPIC -c -o src/source_map.o src/source_map.cpp
+g++ -std=gnu++20 -Wall -O2 -std=c++11 -I ./include  -fPIC -c -o src/error_handling.o src/error_handling.cpp
+g++ -std=gnu++20 -Wall -O2 -std=c++11 -I ./include  -fPIC -c -o src/memory/allocator.o src/memory/allocator.cpp
+g++ -std=gnu++20 -Wall -O2 -std=c++11 -I ./include  -fPIC -c -o src/memory/shared_ptr.o src/memory/shared_ptr.cpp
+g++ -std=gnu++20 -Wall -O2 -std=c++11 -I ./include  -fPIC -c -o src/utf8_string.o src/utf8_string.cpp
+g++ -std=gnu++20 -Wall -O2 -std=c++11 -I ./include  -fPIC -c -o src/base64vlq.o src/base64vlq.cpp
+mkdir lib
+ar rcvs lib/libsass.a src/cencode.o src/ast.o src/ast_values.o src/ast_supports.o src/ast_sel_cmp.o src/ast_sel_unify.o src/ast_sel_super.o src/ast_sel_weave.o src/ast_selectors.o src/context.o src/constants.o src/fn_utils.o src/fn_miscs.o src/fn_maps.o src/fn_lists.o src/fn_colors.o src/fn_numbers.o src/fn_strings.o src/fn_selectors.o src/color_maps.o src/environment.o src/ast_fwd_decl.o src/bind.o src/file.o src/util.o src/util_string.o src/json.o src/units.o src/values.o src/plugins.o src/source.o src/position.o src/lexer.o src/parser.o src/parser_selectors.o src/prelexer.o src/eval.o src/eval_selectors.o src/expand.o src/listize.o src/cssize.o src/extender.o src/extension.o src/stylesheet.o src/output.o src/inspect.o src/emitter.o src/check_nesting.o src/remove_placeholders.o src/sass.o src/sass_values.o src/sass_context.o src/sass_functions.o src/sass2scss.o src/backtrace.o src/operators.o src/ast2c.o src/c2ast.o src/to_value.o src/source_map.o src/error_handling.o src/memory/allocator.o src/memory/shared_ptr.o src/utf8_string.o src/base64vlq.o
+a - src/cencode.o
+a - src/ast.o
+a - src/ast_values.o
+a - src/ast_supports.o
+a - src/ast_sel_cmp.o
+a - src/ast_sel_unify.o
+a - src/ast_sel_super.o
+a - src/ast_sel_weave.o
+a - src/ast_selectors.o
+a - src/context.o
+a - src/constants.o
+a - src/fn_utils.o
+a - src/fn_miscs.o
+a - src/fn_maps.o
+a - src/fn_lists.o
+a - src/fn_colors.o
+a - src/fn_numbers.o
+a - src/fn_strings.o
+a - src/fn_selectors.o
+a - src/color_maps.o
+a - src/environment.o
+a - src/ast_fwd_decl.o
+a - src/bind.o
+a - src/file.o
+a - src/util.o
+a - src/util_string.o
+a - src/json.o
+a - src/units.o
+a - src/values.o
+a - src/plugins.o
+a - src/source.o
+a - src/position.o
+a - src/lexer.o
+a - src/parser.o
+a - src/parser_selectors.o
+a - src/prelexer.o
+a - src/eval.o
+a - src/eval_selectors.o
+a - src/expand.o
+a - src/listize.o
+a - src/cssize.o
+a - src/extender.o
+a - src/extension.o
+a - src/stylesheet.o
+a - src/output.o
+a - src/inspect.o
+a - src/emitter.o
+a - src/check_nesting.o
+a - src/remove_placeholders.o
+a - src/sass.o
+a - src/sass_values.o
+a - src/sass_context.o
+a - src/sass_functions.o
+a - src/sass2scss.o
+a - src/backtrace.o
+a - src/operators.o
+a - src/ast2c.o
+a - src/c2ast.o
+a - src/to_value.o
+a - src/source_map.o
+a - src/error_handling.o
+a - src/memory/allocator.o
+a - src/memory/shared_ptr.o
+a - src/utf8_string.o
+a - src/base64vlq.o
+make[1]: Leaving directory '/tmp/RtmpIUs5hl/R.INSTALL130f1202cf185/sass/src/libsass'
+g++ -std=gnu++20 -shared -L/opt/R/4.6.0/lib/R/lib -L/usr/local/lib -o sass.so compile.o init.o ./libsass/lib/libsass.a -L/opt/R/4.6.0/lib/R/lib -lR
+installing to /opt/R/4.6.0/lib/R/library/00LOCK-sass/00new/sass/libs
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (sass)
+* installing *source* package ‘lme4’ ...
+** this is package ‘lme4’ version ‘2.1-0’
+** package ‘lme4’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C++ compiler: ‘g++ (Debian 12.2.0-14+deb12u1) 12.2.0’
+g++ -std=gnu++20 -I"/opt/R/4.6.0/lib/R/include" -DNDEBUG  -I'/opt/R/4.6.0/lib/R/library/Matrix/include' -I'/opt/R/4.6.0/lib/R/library/Rcpp/include' -I'/opt/R/4.6.0/lib/R/library/RcppEigen/include' -I/usr/local/include   -DNDEBUG -DEIGEN_DONT_VECTORIZE -fpic  -g -O2   -c external.cpp -o external.o
+g++ -std=gnu++20 -I"/opt/R/4.6.0/lib/R/include" -DNDEBUG  -I'/opt/R/4.6.0/lib/R/library/Matrix/include' -I'/opt/R/4.6.0/lib/R/library/Rcpp/include' -I'/opt/R/4.6.0/lib/R/library/RcppEigen/include' -I/usr/local/include   -DNDEBUG -DEIGEN_DONT_VECTORIZE -fpic  -g -O2   -c glmFamily.cpp -o glmFamily.o
+g++ -std=gnu++20 -I"/opt/R/4.6.0/lib/R/include" -DNDEBUG  -I'/opt/R/4.6.0/lib/R/library/Matrix/include' -I'/opt/R/4.6.0/lib/R/library/Rcpp/include' -I'/opt/R/4.6.0/lib/R/library/RcppEigen/include' -I/usr/local/include   -DNDEBUG -DEIGEN_DONT_VECTORIZE -fpic  -g -O2   -c optimizer.cpp -o optimizer.o
+g++ -std=gnu++20 -I"/opt/R/4.6.0/lib/R/include" -DNDEBUG  -I'/opt/R/4.6.0/lib/R/library/Matrix/include' -I'/opt/R/4.6.0/lib/R/library/Rcpp/include' -I'/opt/R/4.6.0/lib/R/library/RcppEigen/include' -I/usr/local/include   -DNDEBUG -DEIGEN_DONT_VECTORIZE -fpic  -g -O2   -c predModule.cpp -o predModule.o
+g++ -std=gnu++20 -I"/opt/R/4.6.0/lib/R/include" -DNDEBUG  -I'/opt/R/4.6.0/lib/R/library/Matrix/include' -I'/opt/R/4.6.0/lib/R/library/Rcpp/include' -I'/opt/R/4.6.0/lib/R/library/RcppEigen/include' -I/usr/local/include   -DNDEBUG -DEIGEN_DONT_VECTORIZE -fpic  -g -O2   -c respModule.cpp -o respModule.o
+g++ -std=gnu++20 -shared -L/opt/R/4.6.0/lib/R/lib -L/usr/local/lib -o lme4.so external.o glmFamily.o optimizer.o predModule.o respModule.o -L/opt/R/4.6.0/lib/R/lib -lR
+installing to /opt/R/4.6.0/lib/R/library/00LOCK-lme4/00new/lme4/libs
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (lme4)
+* installing *source* package ‘gargle’ ...
+** this is package ‘gargle’ version ‘1.7.0’
+** package ‘gargle’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (gargle)
+* installing *source* package ‘ragg’ ...
+** this is package ‘ragg’ version ‘1.5.2’
+** package ‘ragg’ successfully unpacked and MD5 sums checked
+** using staged installation
+Found pkg-config cflags and libs!
+Using PKG_CFLAGS=-I/usr/include/freetype2 -I/usr/include/libpng16 -I/usr/include/x86_64-linux-gnu 
+Using PKG_LIBS=-lfreetype -lpng16 -ltiff -ljpeg -lwebpmux -lwebp 
+** libs
+using C++ compiler: ‘g++ (Debian 12.2.0-14+deb12u1) 12.2.0’
+g++ -std=gnu++20 -I"/opt/R/4.6.0/lib/R/include" -DNDEBUG -I./agg/include -I/usr/include/freetype2 -I/usr/include/libpng16 -I/usr/include/x86_64-linux-gnu  -I'/opt/R/4.6.0/lib/R/library/systemfonts/include' -I'/opt/R/4.6.0/lib/R/library/textshaping/include' -I/usr/local/include    -fpic  -g -O2   -c capture_dev.cpp -o capture_dev.o
+g++ -std=gnu++20 -I"/opt/R/4.6.0/lib/R/include" -DNDEBUG -I./agg/include -I/usr/include/freetype2 -I/usr/include/libpng16 -I/usr/include/x86_64-linux-gnu  -I'/opt/R/4.6.0/lib/R/library/systemfonts/include' -I'/opt/R/4.6.0/lib/R/library/textshaping/include' -I/usr/local/include    -fpic  -g -O2   -c init.cpp -o init.o
+g++ -std=gnu++20 -I"/opt/R/4.6.0/lib/R/include" -DNDEBUG -I./agg/include -I/usr/include/freetype2 -I/usr/include/libpng16 -I/usr/include/x86_64-linux-gnu  -I'/opt/R/4.6.0/lib/R/library/systemfonts/include' -I'/opt/R/4.6.0/lib/R/library/textshaping/include' -I/usr/local/include    -fpic  -g -O2   -c jpeg_dev.cpp -o jpeg_dev.o
+g++ -std=gnu++20 -I"/opt/R/4.6.0/lib/R/include" -DNDEBUG -I./agg/include -I/usr/include/freetype2 -I/usr/include/libpng16 -I/usr/include/x86_64-linux-gnu  -I'/opt/R/4.6.0/lib/R/library/systemfonts/include' -I'/opt/R/4.6.0/lib/R/library/textshaping/include' -I/usr/local/include    -fpic  -g -O2   -c png_dev.cpp -o png_dev.o
+g++ -std=gnu++20 -I"/opt/R/4.6.0/lib/R/include" -DNDEBUG -I./agg/include -I/usr/include/freetype2 -I/usr/include/libpng16 -I/usr/include/x86_64-linux-gnu  -I'/opt/R/4.6.0/lib/R/library/systemfonts/include' -I'/opt/R/4.6.0/lib/R/library/textshaping/include' -I/usr/local/include    -fpic  -g -O2   -c ppm_dev.cpp -o ppm_dev.o
+g++ -std=gnu++20 -I"/opt/R/4.6.0/lib/R/include" -DNDEBUG -I./agg/include -I/usr/include/freetype2 -I/usr/include/libpng16 -I/usr/include/x86_64-linux-gnu  -I'/opt/R/4.6.0/lib/R/library/systemfonts/include' -I'/opt/R/4.6.0/lib/R/library/textshaping/include' -I/usr/local/include    -fpic  -g -O2   -c record_dev.cpp -o record_dev.o
+g++ -std=gnu++20 -I"/opt/R/4.6.0/lib/R/include" -DNDEBUG -I./agg/include -I/usr/include/freetype2 -I/usr/include/libpng16 -I/usr/include/x86_64-linux-gnu  -I'/opt/R/4.6.0/lib/R/library/systemfonts/include' -I'/opt/R/4.6.0/lib/R/library/textshaping/include' -I/usr/local/include    -fpic  -g -O2   -c tiff_dev.cpp -o tiff_dev.o
+g++ -std=gnu++20 -I"/opt/R/4.6.0/lib/R/include" -DNDEBUG -I./agg/include -I/usr/include/freetype2 -I/usr/include/libpng16 -I/usr/include/x86_64-linux-gnu  -I'/opt/R/4.6.0/lib/R/library/systemfonts/include' -I'/opt/R/4.6.0/lib/R/library/textshaping/include' -I/usr/local/include    -fpic  -g -O2   -c webp_anim_dev.cpp -o webp_anim_dev.o
+g++ -std=gnu++20 -I"/opt/R/4.6.0/lib/R/include" -DNDEBUG -I./agg/include -I/usr/include/freetype2 -I/usr/include/libpng16 -I/usr/include/x86_64-linux-gnu  -I'/opt/R/4.6.0/lib/R/library/systemfonts/include' -I'/opt/R/4.6.0/lib/R/library/textshaping/include' -I/usr/local/include    -fpic  -g -O2   -c webp_dev.cpp -o webp_dev.o
+g++ -std=gnu++20 -I"/opt/R/4.6.0/lib/R/include" -DNDEBUG -I./agg/include -I/usr/include/freetype2 -I/usr/include/libpng16 -I/usr/include/x86_64-linux-gnu  -I'/opt/R/4.6.0/lib/R/library/systemfonts/include' -I'/opt/R/4.6.0/lib/R/library/textshaping/include' -I/usr/local/include    -fpic  -g -O2   -c agg/src/agg_curves.cpp -o agg/src/agg_curves.o
+g++ -std=gnu++20 -I"/opt/R/4.6.0/lib/R/include" -DNDEBUG -I./agg/include -I/usr/include/freetype2 -I/usr/include/libpng16 -I/usr/include/x86_64-linux-gnu  -I'/opt/R/4.6.0/lib/R/library/systemfonts/include' -I'/opt/R/4.6.0/lib/R/library/textshaping/include' -I/usr/local/include    -fpic  -g -O2   -c agg/src/agg_font_freetype.cpp -o agg/src/agg_font_freetype.o
+g++ -std=gnu++20 -I"/opt/R/4.6.0/lib/R/include" -DNDEBUG -I./agg/include -I/usr/include/freetype2 -I/usr/include/libpng16 -I/usr/include/x86_64-linux-gnu  -I'/opt/R/4.6.0/lib/R/library/systemfonts/include' -I'/opt/R/4.6.0/lib/R/library/textshaping/include' -I/usr/local/include    -fpic  -g -O2   -c agg/src/agg_image_filters.cpp -o agg/src/agg_image_filters.o
+g++ -std=gnu++20 -I"/opt/R/4.6.0/lib/R/include" -DNDEBUG -I./agg/include -I/usr/include/freetype2 -I/usr/include/libpng16 -I/usr/include/x86_64-linux-gnu  -I'/opt/R/4.6.0/lib/R/library/systemfonts/include' -I'/opt/R/4.6.0/lib/R/library/textshaping/include' -I/usr/local/include    -fpic  -g -O2   -c agg/src/agg_trans_affine.cpp -o agg/src/agg_trans_affine.o
+g++ -std=gnu++20 -I"/opt/R/4.6.0/lib/R/include" -DNDEBUG -I./agg/include -I/usr/include/freetype2 -I/usr/include/libpng16 -I/usr/include/x86_64-linux-gnu  -I'/opt/R/4.6.0/lib/R/library/systemfonts/include' -I'/opt/R/4.6.0/lib/R/library/textshaping/include' -I/usr/local/include    -fpic  -g -O2   -c agg/src/agg_vcgen_dash.cpp -o agg/src/agg_vcgen_dash.o
+g++ -std=gnu++20 -I"/opt/R/4.6.0/lib/R/include" -DNDEBUG -I./agg/include -I/usr/include/freetype2 -I/usr/include/libpng16 -I/usr/include/x86_64-linux-gnu  -I'/opt/R/4.6.0/lib/R/library/systemfonts/include' -I'/opt/R/4.6.0/lib/R/library/textshaping/include' -I/usr/local/include    -fpic  -g -O2   -c agg/src/agg_vcgen_stroke.cpp -o agg/src/agg_vcgen_stroke.o
+ar rcs agg/libstatagg.a agg/src/agg_curves.o agg/src/agg_font_freetype.o agg/src/agg_image_filters.o agg/src/agg_trans_affine.o agg/src/agg_vcgen_dash.o agg/src/agg_vcgen_stroke.o
+g++ -std=gnu++20 -shared -L/opt/R/4.6.0/lib/R/lib -L/usr/local/lib -o ragg.so capture_dev.o init.o jpeg_dev.o png_dev.o ppm_dev.o record_dev.o tiff_dev.o webp_anim_dev.o webp_dev.o -Lagg -lstatagg -lfreetype -lpng16 -ltiff -ljpeg -lwebpmux -lwebp -L/opt/R/4.6.0/lib/R/lib -lR
+installing to /opt/R/4.6.0/lib/R/library/00LOCK-ragg/00new/ragg/libs
+** R
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (ragg)
+* installing *source* package ‘bslib’ ...
+** this is package ‘bslib’ version ‘0.12.0’
+** package ‘bslib’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (bslib)
+* installing *source* package ‘pbkrtest’ ...
+** this is package ‘pbkrtest’ version ‘0.5.5’
+** package ‘pbkrtest’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (pbkrtest)
+* installing *source* package ‘googledrive’ ...
+** this is package ‘googledrive’ version ‘2.2.0’
+** package ‘googledrive’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (googledrive)
+* installing *source* package ‘rmarkdown’ ...
+** this is package ‘rmarkdown’ version ‘2.32’
+** package ‘rmarkdown’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (rmarkdown)
+* installing *source* package ‘car’ ...
+** this is package ‘car’ version ‘3.1-5’
+** package ‘car’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (car)
+* installing *source* package ‘googlesheets4’ ...
+** this is package ‘googlesheets4’ version ‘1.1.3’
+** package ‘googlesheets4’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (googlesheets4)
+* installing *source* package ‘reprex’ ...
+** this is package ‘reprex’ version ‘2.1.1’
+** package ‘reprex’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (reprex)
+* installing *source* package ‘rstatix’ ...
+** this is package ‘rstatix’ version ‘1.1.0’
+** package ‘rstatix’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (rstatix)
+* installing *source* package ‘tidyverse’ ...
+** this is package ‘tidyverse’ version ‘2.0.0’
+** package ‘tidyverse’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (tidyverse)
+* installing *source* package ‘ggpubr’ ...
+** this is package ‘ggpubr’ version ‘1.0.0’
+** package ‘ggpubr’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (ggpubr)
+* installing *source* package ‘survminer’ ...
+** this is package ‘survminer’ version ‘0.5.2’
+** package ‘survminer’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (survminer)
+
+The downloaded source packages are in
+	‘/tmp/RtmpS5Rk0V/downloaded_packages’
+Updating HTML index of packages in '.Library'
+Making 'packages.html' ... done

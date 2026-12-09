@@ -1,0 +1,34 @@
+trying URL 'https://cloud.r-project.org/src/contrib/svglite_2.2.2.tar.gz'
+Content type 'application/x-gzip' length 125651 bytes (122 KB)
+==================================================
+downloaded 122 KB
+
+* installing *source* package ‘svglite’ ...
+** this is package ‘svglite’ version ‘2.2.2’
+** package ‘svglite’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C++ compiler: ‘g++ (Debian 12.2.0-14+deb12u1) 12.2.0’
+g++ -std=gnu++20 -I"/opt/R/4.6.0/lib/R/include" -DNDEBUG  -I'/opt/R/4.6.0/lib/R/library/cpp11/include' -I'/opt/R/4.6.0/lib/R/library/systemfonts/include' -I'/opt/R/4.6.0/lib/R/library/textshaping/include' -I/usr/local/include    -fpic  -g -O2   -c SvgStream.cpp -o SvgStream.o
+g++ -std=gnu++20 -I"/opt/R/4.6.0/lib/R/include" -DNDEBUG  -I'/opt/R/4.6.0/lib/R/library/cpp11/include' -I'/opt/R/4.6.0/lib/R/library/systemfonts/include' -I'/opt/R/4.6.0/lib/R/library/textshaping/include' -I/usr/local/include    -fpic  -g -O2   -c cpp11.cpp -o cpp11.o
+g++ -std=gnu++20 -I"/opt/R/4.6.0/lib/R/include" -DNDEBUG  -I'/opt/R/4.6.0/lib/R/library/cpp11/include' -I'/opt/R/4.6.0/lib/R/library/systemfonts/include' -I'/opt/R/4.6.0/lib/R/library/textshaping/include' -I/usr/local/include    -fpic  -g -O2   -c devSVG.cpp -o devSVG.o
+g++ -std=gnu++20 -shared -L/opt/R/4.6.0/lib/R/lib -L/usr/local/lib -o svglite.so SvgStream.o cpp11.o devSVG.o -lpng -lz -L/opt/R/4.6.0/lib/R/lib -lR
+installing to /opt/R/4.6.0/lib/R/library/00LOCK-svglite/00new/svglite/libs
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (svglite)
+
+The downloaded source packages are in
+	‘/tmp/RtmpTf4VSr/downloaded_packages’
+Updating HTML index of packages in '.Library'
+Making 'packages.html' ... done
